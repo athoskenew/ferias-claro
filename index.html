@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="ferias">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Férias CLT: 1/3, Abono, INSS e IRRF | Férias Claras</title>
+  <meta name="description" content="Calcule o valor líquido das suas férias CLT com 1/3 constitucional, venda de 10 dias (abono pecuniário), adiantamento do 13º, INSS, IRRF e férias proporcionais.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Calculadora de Férias CLT e Proporcionais | Férias Claras">
+  <meta property="og:description" content="Simule férias líquidas com 1/3, venda de 10 dias, INSS e IRRF ou calcule férias proporcionais em segundos. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/ferias/">
+  <link rel="canonical" href="https://ferramentasonline.site/ferias/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/ferias/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/ferias/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/ferias/visual.js?v=2.0.0" defer></script>
+  <script src="/ferias/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Férias Claras",
+    "url": "https://ferramentasonline.site/ferias/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de férias CLT para simular valor líquido com 1/3 constitucional, venda de 10 dias (abono pecuniário), INSS, IRRF e férias proporcionais.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/ferias/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span><span>Férias Claras</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de Férias CLT e Proporcionais</h1>
+    <p>Estime o valor líquido com 1/3, venda de 10 dias, INSS e IRRF direto no navegador.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de férias">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="ferias" label="Modo de cálculo">
+        <option value="ferias">Férias líquidas</option>
+        <option value="proporcional">Proporcionais (avos)</option>
+      </ct-segmented>
+    </div>
+
+    <div class="split">
+      <form class="form" onsubmit="return false;" novalidate>
+        <div id="panel-ferias">
+          <div class="row2">
+            <ct-field id="f-sal" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4000"></ct-field>
+            <ct-select id="f-dias" label="Dias de férias" value="30">
+              <option value="30">30 dias</option>
+              <option value="20">20 dias</option>
+              <option value="15">15 dias</option>
+              <option value="10">10 dias</option>
+            </ct-select>
+          </div>
+          <div class="row2" style="margin-top:16px">
+            <ct-select id="f-abono" label="Vender 10 dias?" value="nao">
+              <option value="nao">Não vender</option>
+              <option value="sim">Sim (abono 10 dias)</option>
+            </ct-select>
+            <ct-field id="f-dep" label="Dependentes (IRRF)" inputmode="numeric" autocomplete="off" placeholder="0" value="0"></ct-field>
+          </div>
+          <div style="margin-top:16px">
+            <ct-select id="f-13" label="Adiantar 1ª parcela do 13º?" value="nao">
+              <option value="nao">Não adiantar</option>
+              <option value="sim">Sim (50% do salário)</option>
+            </ct-select>
+          </div>
+        </div>
+
+        <div id="panel-proporcional" hidden>
+          <div class="row2">
+            <ct-field id="p-sal" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4000"></ct-field>
+            <ct-field id="p-meses" label="Meses trabalhados (1–12)" inputmode="numeric" autocomplete="off" placeholder="8"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </form>
+
+      <div class="out" data-peek aria-live="polite">
+        <div id="fig" class="fig" aria-hidden="true"></div>
+        <p class="ans-big" id="res-main">—</p>
+        <p class="ans-sub" id="res-sub">Informe o salário bruto mensal para calcular suas férias líquidas.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <p class="note">Simulação informativa com tabelas progressivas CLT de INSS e IRRF (incluindo desconto simplificado mensal). Não substitui o recibo oficial do RH ou contador.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides" id="guias">
+    <h2>Guias práticos sobre cálculo de férias</h2>
+    <div class="glist">
+      <a class="gcard" href="/ferias/como-calcular-ferias-com-um-terco-constitucional/">
+        <h3>Como calcular férias com 1/3 constitucional passo a passo?</h3>
+        <p>Fórmula passo a passo do valor bruto + 1/3 constitucional, descontos de INSS/IRRF e tabela pronta por faixa salarial.</p>
+      </a>
+      <a class="gcard" href="/ferias/como-funciona-vender-10-dias-de-ferias-abono-pecuniario/">
+        <h3>Como funciona vender 10 dias de férias (abono pecuniário)?</h3>
+        <p>Veja quanto rende vender 1/3 das férias, a isenção de INSS e IRRF sobre o abono e até quando pedir ao RH.</p>
+      </a>
+      <a class="gcard" href="/ferias/desconto-de-inss-e-irrf-nas-ferias/">
+        <h3>Como funcionam os descontos de INSS e IRRF nas férias?</h3>
+        <p>Por que o IRRF sobe no mês de férias, como o desconto simplificado reduz o imposto e quais parcelas são isentas.</p>
+      </a>
+      <a class="gcard" href="/ferias/como-calcular-ferias-proporcionais-por-mes-trabalhado/">
+        <h3>Como calcular férias proporcionais por mês trabalhado?</h3>
+        <p>Regra de 1/12 avos, fração de 15 dias no mês e tabela pronta de férias proporcionais + 1/3 para rescisão ou planejamento.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <p><strong>Férias Claras</strong> · Parte do <a href="/">Kit Claro — Ferramentas Online</a>. Cálculos no navegador, sem cadastro.</p>
+  <p class="links"><a href="/hora/">Hora Clara</a> · <a href="/prazo/">Prazo Claro</a> · <a href="/curriculo/">Currículo ATS</a> · <a href="/recibo/">Recibo Claro</a></p>
+</div></footer>
+</body>
+</html>
