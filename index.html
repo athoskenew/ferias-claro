@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Férias CLT: 1/3, Abono, INSS e IRRF | Férias Claras</title>
-  <meta name="description" content="Calcule o valor líquido das suas férias CLT com 1/3 constitucional, venda de 10 dias (abono pecuniário), adiantamento do 13º, INSS, IRRF e férias proporcionais.">
+  <title>Calculadora de férias CLT: valor líquido e 1/3</title>
+  <meta name="description" content="Estime férias CLT com adicional de 1/3, abono de até 10 dias, INSS e IRRF. Simule também o valor bruto proporcional.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Férias CLT e Proporcionais | Férias Claras">
-  <meta property="og:description" content="Simule férias líquidas com 1/3, venda de 10 dias, INSS e IRRF ou calcule férias proporcionais em segundos. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora de férias CLT: valor líquido e 1/3">
+  <meta property="og:description" content="Estime férias CLT com adicional de 1/3, abono de até 10 dias, INSS e IRRF. Simule também o valor bruto proporcional.">
   <meta property="og:url" content="https://ferramentasonline.site/ferias/">
   <link rel="canonical" href="https://ferramentasonline.site/ferias/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/ferias/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/ferias/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/ferias/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Férias CLT — ferramenta online gratuita em ferramentasonline.site/ferias/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/ferias/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A calculadora mostra férias proporcionais líquidas ou brutas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo proporcional, mostra o valor bruto estimado das férias e do adicional de 1/3; não calcula INSS nem IRRF nesse modo. Confira a rescisão e as regras aplicáveis com o RH ou profissional responsável."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a opção de vender 10 dias aparece no cálculo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo de férias, a simulação separa férias gozadas e abono pecuniário, com a opção de 10 dias. O resultado é estimativo; confirme prazo, período e valores com o RH."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Horas extras e outros adicionais entram automaticamente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Os campos atuais usam salário mensal e opções da tela; não coletam médias de horas extras, comissões ou outros adicionais. Se houver parcelas variáveis, o cálculo real pode mudar."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -140,6 +172,14 @@
         <h3>Como calcular férias proporcionais por mês trabalhado?</h3>
         <p>Regra de 1/12 avos, fração de 15 dias no mês e tabela pronta de férias proporcionais + 1/3 para rescisão ou planejamento.</p>
       </a>
+    </div>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>A calculadora mostra férias proporcionais líquidas ou brutas?</summary><p>No modo proporcional, mostra o valor bruto estimado das férias e do adicional de 1/3; não calcula INSS nem IRRF nesse modo. Confira a rescisão e as regras aplicáveis com o RH ou profissional responsável.</p></details>
+      <details><summary>Como a opção de vender 10 dias aparece no cálculo?</summary><p>No modo de férias, a simulação separa férias gozadas e abono pecuniário, com a opção de 10 dias. O resultado é estimativo; confirme prazo, período e valores com o RH.</p></details>
+      <details><summary>Horas extras e outros adicionais entram automaticamente?</summary><p>Não. Os campos atuais usam salário mensal e opções da tela; não coletam médias de horas extras, comissões ou outros adicionais. Se houver parcelas variáveis, o cálculo real pode mudar.</p></details>
     </div>
   </section>
 </main>
